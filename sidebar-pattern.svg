@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="1080" viewBox="0 0 220 1080" fill="none">
+  <!-- Booklet-faithful rail: sand ground + lighter cream geometry (not dark strokes) -->
+  <rect width="220" height="1080" fill="#DFCCB6"/>
+
+  <!-- soft motif color -->
+  <!-- fill #EFE4D7 / stroke #EFE4D7 -->
+
+  <!-- top: large ring, clipped by edges like the print -->
+  <circle cx="28" cy="48" r="92" stroke="#EFE4D7" stroke-width="14"/>
+
+  <!-- small diamond -->
+  <rect x="48" y="168" width="18" height="18" fill="#EFE4D7" transform="rotate(45 57 177)"/>
+
+  <!-- plus of dots -->
+  <g fill="#EFE4D7">
+    <circle cx="72" cy="248" r="5.5"/>
+    <circle cx="72" cy="230" r="5.5"/>
+    <circle cx="72" cy="266" r="5.5"/>
+    <circle cx="54" cy="248" r="5.5"/>
+    <circle cx="90" cy="248" r="5.5"/>
+  </g>
+
+  <!-- hollow mid ring -->
+  <circle cx="168" cy="340" r="46" stroke="#EFE4D7" stroke-width="11"/>
+
+  <!-- tetris L (3 blocks) -->
+  <g fill="#EFE4D7">
+    <rect x="36" y="430" width="28" height="28" rx="3"/>
+    <rect x="36" y="462" width="28" height="28" rx="3"/>
+    <rect x="68" y="462" width="28" height="28" rx="3"/>
+  </g>
+
+  <!-- lone dot -->
+  <circle cx="168" cy="520" r="7" fill="#EFE4D7"/>
+
+  <!-- mid diamond -->
+  <rect x="150" y="580" width="16" height="16" fill="#EFE4D7" transform="rotate(45 158 588)"/>
+
+  <!-- stepped bar -->
+  <g fill="#EFE4D7">
+    <rect x="42" y="640" width="26" height="26" rx="3"/>
+    <rect x="68" y="666" width="26" height="26" rx="3"/>
+    <rect x="94" y="692" width="26" height="26" rx="3"/>
+  </g>
+
+  <!-- cluster dots -->
+  <g fill="#EFE4D7">
+    <circle cx="168" cy="720" r="5"/>
+    <circle cx="186" cy="736" r="5"/>
+    <circle cx="152" cy="742" r="5"/>
+  </g>
+
+  <!-- large bottom ring -->
+  <circle cx="110" cy="920" r="118" stroke="#EFE4D7" stroke-width="16"/>
+
+  <!-- bottom accents -->
+  <rect x="168" y="990" width="14" height="14" fill="#EFE4D7" transform="rotate(45 175 997)"/>
+  <g fill="#EFE4D7">
+    <circle cx="78" cy="1020" r="6"/>
+    <circle cx="98" cy="1020" r="6"/>
+  </g>
+</svg>
